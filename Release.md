@@ -9,4 +9,4 @@
 1. Updated version info in `setup.py`, `setup.cfg` and `__init__.py`
 2. Add a git tag `git tag v{Major}.{Minor}.{Patch}`
 3. Build the package `python3 -m build`
-4. Publish the package to pip `twine upload dist/*`
+4. Publish the package to pip `python3 -m twine upload dist/*`
